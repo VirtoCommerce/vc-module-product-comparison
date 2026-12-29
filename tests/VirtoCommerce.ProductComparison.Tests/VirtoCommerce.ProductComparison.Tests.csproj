@@ -10,7 +10,7 @@
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
     <PackageReference Include="FluentAssertions" Version="7.2.0" />
-    <!-- Must match the module's EF Core (10.0.12), or the build warns MSB3277. -->
+    <!-- Must match the module's EF Core (10.0.16), or the build warns MSB3277. -->
     <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.16" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.4.0" />
     <!-- Storefront E2E only: the browser that drives the real storefront. -->
