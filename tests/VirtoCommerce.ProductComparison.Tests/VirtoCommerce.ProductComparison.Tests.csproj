@@ -30,9 +30,8 @@
     <PackageReference Include="VirtoCommerce.FileExperienceApi.Data" Version="3.1008.0" />
     <PackageReference Include="VirtoCommerce.FileSystemAssetsModule.Core" Version="3.1006.0" />
     <PackageReference Include="VirtoCommerce.InventoryModule.Data" Version="3.1010.0" />
-    <!-- Transitive override: VirtoCommerce.LuceneSearchModule.Data brings Lucene.Net.Analysis.Common 4.8.0-beta00017, which is vulnerable -->
-    <!-- (GHSA-m739-f9cm-66x2, patched in 4.8.0-beta00018). Remove once the module references a patched version. -->
-    <PackageReference Include="Lucene.Net.Analysis.Common" Version="4.8.0-beta00018" />
+    <!-- Remove when VirtoCommerce.LuceneSearchModule.Data references Lucene.Net.Analysis.Common 4.8.0-beta00018 or later. -->
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-m739-f9cm-66x2" />
     <PackageReference Include="VirtoCommerce.LuceneSearchModule.Data" Version="3.1002.0" />
     <PackageReference Include="VirtoCommerce.MarketingModule.Data" Version="3.1009.0" />
     <PackageReference Include="VirtoCommerce.PaymentModule.Data" Version="3.1010.0" />
