@@ -10,8 +10,8 @@
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
     <PackageReference Include="FluentAssertions" Version="7.2.0" />
-    <!-- Must match the module's EF Core (10.0.12), or the build warns MSB3277. -->
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.12" />
+    <!-- Must match the module's EF Core (10.0.16), or the build warns MSB3277. -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.16" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.4.0" />
     <!-- Storefront E2E only: the browser that drives the real storefront. -->
     <PackageReference Include="Microsoft.Playwright" Version="1.63.0" />
@@ -23,17 +23,19 @@
     <PackageReference Include="VirtoCommerce.AssetsModule.Data" Version="3.1010.0" />
     <PackageReference Include="VirtoCommerce.CartModule.Data" Version="3.1012.0" />
     <PackageReference Include="VirtoCommerce.CatalogModule.Data" Version="3.1048.0" />
-    <PackageReference Include="VirtoCommerce.ContentModule.Data" Version="3.1008.0" />
-    <PackageReference Include="VirtoCommerce.ContentModule.FileSystem" Version="3.1008.0" />
+    <PackageReference Include="VirtoCommerce.ContentModule.Data" Version="3.1014.0" />
+    <PackageReference Include="VirtoCommerce.ContentModule.FileSystem" Version="3.1014.0" />
     <PackageReference Include="VirtoCommerce.CoreModule.Data" Version="3.1012.0" />
     <PackageReference Include="VirtoCommerce.CustomerModule.Data" Version="3.1028.0" />
     <PackageReference Include="VirtoCommerce.FileExperienceApi.Data" Version="3.1008.0" />
     <PackageReference Include="VirtoCommerce.FileSystemAssetsModule.Core" Version="3.1006.0" />
     <PackageReference Include="VirtoCommerce.InventoryModule.Data" Version="3.1010.0" />
+    <!-- Remove when VirtoCommerce.LuceneSearchModule.Data references Lucene.Net.Analysis.Common 4.8.0-beta00018 or later. -->
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-m739-f9cm-66x2" />
     <PackageReference Include="VirtoCommerce.LuceneSearchModule.Data" Version="3.1002.0" />
     <PackageReference Include="VirtoCommerce.MarketingModule.Data" Version="3.1009.0" />
     <PackageReference Include="VirtoCommerce.PaymentModule.Data" Version="3.1010.0" />
-    <PackageReference Include="VirtoCommerce.Platform.Modules" Version="3.1078.0" />
+    <PackageReference Include="VirtoCommerce.Platform.Modules" Version="3.1113.0" />
     <PackageReference Include="VirtoCommerce.PricingModule.Data" Version="3.1008.0" />
     <PackageReference Include="VirtoCommerce.ProfileExperienceApiModule.Data" Version="3.1020.0" />
     <PackageReference Include="VirtoCommerce.SearchModule.Data" Version="3.1010.2" />
